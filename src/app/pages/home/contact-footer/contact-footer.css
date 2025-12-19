@@ -165,10 +165,35 @@
   color: #000;
 }
 
-/* COPYRIGHT */
+/* COPYRIGHT - IMPORTANT: Add initial styles */
 .copyright {
   text-align: center;
   padding-top: 30px;
   color: #555;
   font-size: 13px;
+  /* Add these lines */
+  opacity: 1 !important; /* Force visibility */
+  visibility: visible !important;
+  display: block !important;
+}
+
+.developer-credit {
+  margin-top: 10px;
+  color: #888;
+  font-size: 14px;
+  /* Add these lines */
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+}
+
+.developer-link {
+  color: #ff7a18;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.developer-link:hover {
+  color: #ffb347;
+  text-decoration: underline;
 }
