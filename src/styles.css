@@ -1,17 +1,44 @@
-/* You can add global styles to this file, and also import other style files */
-/* Move this block here so it applies to the whole window */
+/* GLOBAL STYLES */
 html, body {
+  width: 100%;        /* Screen evdhi width */
+  max-width: 100%;    /* Screen peksha jast nako */
+  
+  overflow-x: hidden; /* Aadv (Horizontal) scroll BAND */
+  overflow-y: auto;   /* Ubhe scroll chalu */
+  
   margin: 0;
   padding: 0;
-  width: 100%;
-  height: 100%;
-  background: #000; /* This fixes the white border */
+  background-color: #000;
 }
 
+/* Angular App Root Fix */
+app-root {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
 /* It is also good practice to put the box-sizing reset here */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: 'Poppins', sans-serif;
+}
+
+/* Purn Website sathi Smooth Behavior */
+html {
+  scroll-behavior: auto; /* Lenis vapartoy mhanun auto theva */
+}
+
+/* --- CUSTOM SCROLLBAR (Aggressive Gym Look) --- */
+/* --- GLOBAL STYLES (src/styles.css) --- */
+
+/* Chrome, Safari, Edge साठी स्क्रोलबार लपवणे */
+::-webkit-scrollbar {
+    display: none;
+}
+
+/* Firefox साठी स्क्रोलबार लपवणे */
+html {
+    scrollbar-width: none;
 }

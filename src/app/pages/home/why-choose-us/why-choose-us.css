@@ -1,0 +1,119 @@
+.why-choose-section {
+  background-color: #050505;
+  padding: 120px 70px;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.section-title h2 {
+  font-size: 50px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+/* "CHOOSE US" la outline effect (Fakt Border) */
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1px #ff7a18;
+}
+
+.section-title p {
+  color: #888;
+  font-size: 18px;
+}
+
+/* GRID */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  perspective: 1000px; /* 3D effect sathi */
+}
+
+/* 3D CARD */
+.feature-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.03); /* Transparent Black */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 50px 30px;
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.1s ease; /* Smooth mouse movement */
+  transform-style: preserve-3d;    /* 3D Content */
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+/* Hover Effect: Border Glow */
+.feature-card:hover {
+  border-color: #ff7a18;
+  box-shadow: 0 0 30px rgba(255, 122, 24, 0.2); /* Orange Glow */
+}
+
+.card-content {
+  position: relative;
+  z-index: 2;
+  transform: translateZ(50px); /* Text havet var disel (Pop out) */
+}
+
+/* BACKGROUND NUMBER (01, 02) */
+.bg-number {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  font-size: 150px;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.03); /* Ekdum light */
+  z-index: 0;
+  pointer-events: none;
+  transition: color 0.3s;
+}
+
+.feature-card:hover .bg-number {
+  color: rgba(255, 122, 24, 0.1); /* Hover kelyavar orange tint yeil */
+}
+
+/* ICONS & TEXT */
+.icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 10px #ff7a18);
+}
+
+.counter {
+  font-size: 60px;
+  font-weight: 800;
+  color: #fff;
+  margin: 0;
+  line-height: 1;
+}
+
+.counter::after {
+  content: '+';
+  color: #ff7a18;
+  font-size: 40px;
+  vertical-align: top;
+}
+
+.feature-card h4 {
+  color: #ff7a18;
+  font-size: 20px;
+  margin: 15px 0;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.feature-card p {
+  color: #aaa;
+  font-size: 15px;
+  line-height: 1.6;
+}

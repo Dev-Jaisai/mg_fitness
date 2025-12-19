@@ -1,0 +1,42 @@
+<section class="why-choose-section">
+  <div class="container">
+    
+    <div class="section-title">
+      <h2>WHY <span class="outline-text">CHOOSE US?</span></h2>
+      <p>Push your limits with the best facilities in town.</p>
+    </div>
+
+    <div class="features-grid">
+      
+      <div class="feature-card" (mousemove)="onMouseMove($event, c1)" (mouseleave)="onMouseLeave(c1)" #c1>
+        <div class="card-content">
+          <div class="bg-number">01</div> <div class="icon">🔥</div>
+          <h3 class="counter" data-target="50">0</h3>
+          <h4>EXPERT TRAINERS</h4>
+          <p>Certified coaches helping you achieve your goals faster.</p>
+        </div>
+      </div>
+
+      <div class="feature-card" (mousemove)="onMouseMove($event, c2)" (mouseleave)="onMouseLeave(c2)" #c2>
+        <div class="card-content">
+          <div class="bg-number">02</div>
+          <div class="icon">⚡</div>
+          <h3 class="counter" data-target="1000">0</h3>
+          <h4>HAPPY MEMBERS</h4>
+          <p>Join a community of dedicated fitness enthusiasts.</p>
+        </div>
+      </div>
+
+      <div class="feature-card" (mousemove)="onMouseMove($event, c3)" (mouseleave)="onMouseLeave(c3)" #c3>
+        <div class="card-content">
+          <div class="bg-number">03</div>
+          <div class="icon">🏆</div>
+          <h3 class="counter" data-target="15">0</h3>
+          <h4>YEARS EXPERIENCE</h4>
+          <p>Legacy of building strength and confidence.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
