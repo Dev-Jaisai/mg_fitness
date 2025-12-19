@@ -15,8 +15,11 @@ import Lenis from 'lenis';
   styleUrls: ['./home.css'],
 })
 export class Home implements AfterViewInit {
-  @ViewChild('mainnavbar', { static: true }) navbar!: ElementRef<HTMLElement>;
+// ▼▼▼ हे नवीन ॲड करा ▼▼▼
+  videoPath: string = '/assets/video/gym-hero.mp4'; 
+  // ▲▲▲ ▲▲▲
 
+  @ViewChild('mainnavbar', { static: true }) navbar!: ElementRef<HTMLElement>;
   ngAfterViewInit(): void {
  
 

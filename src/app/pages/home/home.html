@@ -5,17 +5,23 @@
     <a (click)="scrollTo('mission')">MISSION</a>
     <a (click)="scrollTo('connect')">CONNECT</a>
   </div>
-<div class="logo">
-    MG <span>FITNESS</span>
-  </div>
+  <div class="logo">MG <span>FITNESS</span></div>
 
   <button class="btn-primary" (click)="scrollTo('connect')">JOIN NOW</button>
 </nav>
 
 <section id="arena" class="hero">
-  <video autoplay muted loop playsinline class="hero-video">
-    <source src="assets/video/gym-hero.mp4" type="video/mp4">
+  <video 
+    [src]="videoPath" 
+    autoplay 
+    muted 
+    loop 
+    playsinline 
+    class="hero-video"
+    oncanplay="this.play()" 
+    onloadedmetadata="this.muted = true">
   </video>
+
   <div class="overlay"></div>
 
   <div class="hero-content">
@@ -24,14 +30,15 @@
       <span class="line line-2">WILL MAKE YOU</span>
       <span class="line line-3">STRONGER</span>
     </h1>
+    
     <p>Build strength, confidence, and discipline with world-class training and equipment.</p>
+    
     <div class="hero-buttons">
       <button class="btn-primary" (click)="scrollTo('connect')">JOIN NOW</button>
       <button class="btn-outline" (click)="scrollTo('zones')">EXPLORE ZONES</button>
     </div>
   </div>
 </section>
-
 <div id="zones">
   <app-training-zones></app-training-zones>
 </div>
@@ -39,8 +46,6 @@
 <div id="mission">
   <app-why-choose-us></app-why-choose-us>
 </div>
-
-
 
 <div id="connect">
   <app-contact-footer></app-contact-footer>
